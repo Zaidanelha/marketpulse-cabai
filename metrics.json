@@ -1,0 +1,16 @@
+{
+  "MAE": 4620.75439453125,
+  "RMSE": 6885.026361605306,
+  "MAPE": 7.739906013011932,
+  "R2 Score": 0.8892566561698914,
+  "train_rows": 579,
+  "test_rows": 145,
+  "data_rows": 731,
+  "period_start": "2024-04-07",
+  "period_end": "2026-04-07",
+  "harga_min": 19000,
+  "harga_max": 100000,
+  "harga_mean": 47242.81805745554,
+  "harga_latest": 70000,
+  "latest_date": "2026-04-07"
+}

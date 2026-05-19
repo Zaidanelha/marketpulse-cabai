@@ -1,0 +1,9 @@
+[
+  "tahun",
+  "bulan",
+  "hari",
+  "hari_dalam_minggu",
+  "harga_lag1",
+  "harga_lag7",
+  "rolling_mean_7"
+]

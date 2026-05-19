@@ -1,0 +1,22 @@
+PETUNJUK ISI GAMBAR LAPORAN
+
+Gambar 1 - Tren harga cabai rawit merah dari waktu ke waktu:
+Ambil dari aplikasi MarketPulse Cabai -> tab "Tren & Data" -> grafik paling atas berjudul "Tren Harga Harian Cabai Rawit Merah".
+
+Gambar 2 - Distribusi harga cabai rawit merah:
+Ambil dari aplikasi MarketPulse Cabai -> tab "Tren & Data" -> grafik kiri bawah berjudul "Distribusi Harga Cabai Rawit Merah".
+
+Gambar 3 - Perbandingan harga aktual dan hasil prediksi:
+Ambil dari aplikasi MarketPulse Cabai -> tab "Evaluasi Model" -> grafik berjudul "Perbandingan Harga Aktual dan Hasil Prediksi". Pastikan MAE, RMSE, MAPE, dan R2 tidak bernilai 0.
+
+Gambar 4 - Tampilan utama aplikasi MarketPulse Cabai:
+Ambil dari halaman awal aplikasi online. Pastikan judul MarketPulse Cabai dan card statistik terlihat.
+
+Gambar 5 - Tampilan hasil prediksi harga cabai rawit merah:
+Ambil dari tab "Prediksi" setelah tombol "Prediksi Harga" diklik. Pastikan form input, hasil prediksi, status perubahan, dan insight terlihat.
+
+Gambar 6 - Tampilan evaluasi model pada aplikasi online:
+Opsional tetapi disarankan. Ambil dari tab "Evaluasi Model" yang memperlihatkan metrik dan grafik evaluasi.
+
+Link aplikasi online:
+https://marketpulse-cabai.streamlit.app/
